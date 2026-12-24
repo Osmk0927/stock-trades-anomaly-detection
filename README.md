@@ -40,11 +40,11 @@ Because the raw CSV logs exceed GitHub's file-size limits, they are **excluded f
 stock-trades-anomaly-detection/
 ├── README.md
 ├── .gitignore
-├── notebooks/
+├── Notebooks/
 │   ├── 01_EDA_and_Data_Cleaning.ipynb
 │   ├── 02_Feature_Engineering_and_Network_Analysis.ipynb
 │   └── 03_Anomaly_Detection_and_Modeling.ipynb
-└── reports/
+└── Reports/
     └── Stock_Trades_Market_Surveillance_Executive_Report.pdf
 ```
 
@@ -71,7 +71,7 @@ pip install pandas numpy scipy matplotlib seaborn scikit-learn networkx pyarrow 
 
 ## Executive Report
 
-A plain-language, 8-page executive briefing with all verified 2D and 3D charts is available in [`reports/Stock_Trades_Market_Surveillance_Executive_Report.pdf`](reports/Stock_Trades_Market_Surveillance_Executive_Report.pdf).
+A plain-language, 8-page executive briefing with all verified 2D and 3D charts is available in [`Reports/Stock_Trades_Market_Surveillance_Executive_Report.pdf`](Reports/Stock_Trades_Market_Surveillance_Executive_Report.pdf).
 
 ---
 
